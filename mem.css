@@ -1,0 +1,31 @@
+body {
+    background-image: url("Assets/bg.jpg");
+    background-size: cover;
+    background-position: absolute;
+    background-repeat: no-repeat;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+#board{
+    height: 532px;
+    width: 470px;
+    margin: 0 auto;
+    background-color: rgb(127, 0, 0);
+    border: 10px solid #ffd000;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+}
+
+.card{
+    height: 128px;
+    width: 90px;
+    margin: 0px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+h2{
+    color: white;
+}
